@@ -197,7 +197,7 @@ export const experiences = [
   {
     title: 'Enterprise Application Integration Intern (ECM & BPM)',
     company_name: 'Intercom Enterprise',
-    date: '10/2026 – Present',
+    date: '10/2026 – 11/2026',
     points: [
       'Developed Java event handlers and subscriptions in IBM FileNet P8 (Eclipse) to automate document handling for banking clients, including dynamic date-based folder creation and filing by transaction date.',
       'Configured FileNet ACCE for a branch digital-archiving project, including branch-level security and document class setup.',
